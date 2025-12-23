@@ -1,6 +1,9 @@
 # Landing-Page
 Created Landing Page using React for an assignment.
 
+# ScreenShot
+<img width="1366" height="699" alt="image" src="https://github.com/user-attachments/assets/c7abbe99-30c8-45c2-a84b-094be0ed1ac0" />
+
 
 ## Local Setup & Installation
 
