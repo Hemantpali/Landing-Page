@@ -21,12 +21,13 @@ npm install
 npm run dev
 ```
 
-### Project Structure
+## 📁 Project Structure
 
-`Navbar` - Responsive navigation with mobile menu
-`Hero` - Eye-catching header section with CTA buttons
-`Features` - Grid of feature cards with icons
-`Pricing` - Three-tier pricing plans
-`Testimonials` - Customer reviews section
-`CTA` - Call-to-action section
-`Footer` - Complete footer with links
+- **`Navbar`** – Responsive navigation with mobile menu  
+- **`Hero`** – Eye-catching header section with CTA buttons  
+- **`Features`** – Grid of feature cards with icons  
+- **`Pricing`** – Three-tier pricing plans  
+- **`Testimonials`** – Customer reviews section  
+- **`CTA`** – Call-to-action section  
+- **`Footer`** – Complete footer with links
+
