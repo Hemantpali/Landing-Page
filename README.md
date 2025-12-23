@@ -8,8 +8,8 @@ Follow these steps to get the project running locally.
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Hemantpali/Landing-page
-cd Landing-page
+git clone https://github.com/Hemantpali/Landing-Page
+cd Landing-Page
 ```
 
 ### 2. Install Dependencies
